@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-en="CV | damajojung" data-de="Lebenslauf | damajojung">CV | damajojung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><span lang="en">Home</span><span lang="de">Start</span></a>
+
+            <details name="menu">
+                <summary class="active"><span lang="en">About</span><span lang="de">Über mich</span></summary>
+                <div class="dropdown">
+                    <a href="about.html"><span lang="en">About me</span><span lang="de">Über mich</span></a>
+                    <a href="cv.html" aria-current="page"><span lang="en">CV</span><span lang="de">Lebenslauf</span></a>
+                </div>
+            </details>
+
+            <details name="menu">
+                <summary>Portfolio</summary>
+                <div class="dropdown">
+                    <a href="portfolio/investment-simulator.html"><span lang="en">Investment Simulator</span><span lang="de">Investment-Simulator</span></a>
+                    <a href="portfolio/modus_operandi.html">Modus Operandi</a>
+                </div>
+            </details>
+
+            <button type="button" id="lang-toggle">
+                <span class="eng">ENG</span>/<span class="deu">DEU</span>
+            </button>
+            <button type="button" id="theme-toggle"></button>
+        </nav>
+    </header>
+
+    <main>
+        <h1><span lang="en">CV</span><span lang="de">Lebenslauf</span></h1>
+        <p>David Jung, Winterthur</p>
+        <p>
+            <a href="https://www.linkedin.com/in/david-jung-/">LinkedIn</a> |
+            <a href="https://github.com/damajojung">GitHub</a>
+        </p>
+
+        <hr>
+
+        <!-- Work experience -->
+        <section class="cv">
+            <h2><span lang="en">Work Experience</span><span lang="de">Berufserfahrung</span></h2>
+
+            <h3>Senior Data Scientist</h3>
+            <p>Zurich Insurance Company, <span lang="en">Zurich</span><span lang="de">Zürich</span></p>
+            <p class="date"><span lang="en">April 2026 – Present</span><span lang="de">April 2026 – Heute</span></p>
+            <p class="stack">Python, FastAPI, MCP, Azure ML, Azure App Service, Azure Artifacts, Docker, UV</p>
+            <ul class="points">
+                <li lang="en"><strong>AI agents:</strong> Developing agents that take work off underwriters, as well as coding agents, connected through our own MCP servers with custom-built tools (ongoing project).</li>
+                <li lang="de"><strong>KI-Agenten:</strong> Entwicklung von Agenten, die Underwriter entlasten, sowie von Coding Agents; Anbindung über eigene MCP-Server mit selbst geschriebenen Tools (laufendes Projekt).</li>
+                <li lang="en"><strong>Production:</strong> Lead engineer for the dynamic pricing of motor insurance (a layer on top of the core tariff); Python/FastAPI microservices handling 40k–140k requests per day.</li>
+                <li lang="de"><strong>Produktiver Betrieb:</strong> Lead Engineer des Dynamic Pricing für Motorfahrzeugversicherungen (Schicht auf dem Kerntarif); Python/FastAPI-Microservices, 40k–140k Anfragen pro Tag.</li>
+                <li lang="en"><strong>Cloud migration:</strong> Leading the migration of dynamic pricing from R/C# to an enterprise Azure API ecosystem.</li>
+                <li lang="de"><strong>Cloud-Migration:</strong> Leitung der Migration des Dynamic Pricing von R/C# zu einem Enterprise-Azure-API-Ökosystem.</li>
+                <li lang="en"><strong>DevOps &amp; MLOps:</strong> Standardising the build and deployment pipelines for Python packages with UV and Azure Artifacts to reduce latency and maintenance effort.</li>
+                <li lang="de"><strong>DevOps &amp; MLOps:</strong> Standardisierung der Build- und Deployment-Pipelines für Python-Packages mit UV und Azure Artifacts zur Reduzierung von Latenz und Wartungsaufwand.</li>
+            </ul>
+
+            <h3>Data Scientist</h3>
+            <p>Zurich Insurance Company, <span lang="en">Zurich</span><span lang="de">Zürich</span></p>
+            <p class="date"><span lang="en">January 2024 – March 2026</span><span lang="de">Januar 2024 – März 2026</span></p>
+            <p class="stack">Azure, Python, R (R6), C#, Radar Live, LightGBM, Optuna, Streamlit</p>
+            <ul class="points">
+                <li lang="en"><strong>Software engineering:</strong> Co-developed the first dynamic pricing solution as an R6/C# framework for Radar Live (motor insurance portfolio).</li>
+                <li lang="de"><strong>Software Engineering:</strong> Mitentwicklung der ersten Dynamic-Pricing-Lösung als R6/C#-Framework für Radar Live (Motorfahrzeug-Bestand).</li>
+                <li lang="en"><strong>Predictive analytics:</strong> Developed a contract duration model (LightGBM/Optuna) to predict cancellations and steer retention in new business.</li>
+                <li lang="de"><strong>Predictive Analytics:</strong> Entwicklung eines Vertragslaufzeit-Modells (LightGBM/Optuna) zur Kündigungsprognose und Retentionssteuerung im Neugeschäft.</li>
+                <li lang="en"><strong>Business collaboration:</strong> Streamlit simulation platform, developed together with actuaries.</li>
+                <li lang="de"><strong>Fachbereich:</strong> Streamlit-Simulationsplattform, gemeinsam mit Aktuaren erarbeitet.</li>
+            </ul>
+
+            <h3>Head of Machine Learning</h3>
+            <p><span lang="en">Samsa AI (part-time, 20%)</span><span lang="de">Samsa AI (Nebentätigkeit, 20%)</span>, <span lang="en">Zurich</span><span lang="de">Zürich</span></p>
+            <p class="date"><span lang="en">January 2025 – September 2025</span><span lang="de">Januar 2025 – September 2025</span></p>
+            <p class="stack">Python, Generative AI, Diffusion Models, RAG, fal.ai, Supabase, n8n</p>
+            <ul class="points">
+                <li lang="en"><strong>RAG &amp; evaluation:</strong> Contributed to RAG pipelines for AI-based image generation; systematic comparison of diffusion models and parameters for production use.</li>
+                <li lang="de"><strong>RAG &amp; Evaluation:</strong> Mitarbeit an RAG-Pipelines für KI-gestützte Bildgenerierung; systematischer Vergleich von Diffusionsmodellen und Parametern für den Produktiveinsatz.</li>
+            </ul>
+
+            <h3>Data Scientist</h3>
+            <p><span lang="en">Sympany Insurance</span><span lang="de">Sympany Versicherung</span>, Basel</p>
+            <p class="date"><span lang="en">January 2023 – December 2023</span><span lang="de">Januar 2023 – Dezember 2023</span></p>
+            <p class="stack">R, Shiny, Markdown, Azure, IBM Cognos Analytics, Python</p>
+            <ul class="points">
+                <li lang="en"><strong>Reporting &amp; analytics:</strong> Developed and maintained key health insurance dashboards and analyses for the executive board using R Markdown, Shiny and Python.</li>
+                <li lang="de"><strong>Reporting &amp; Analytics:</strong> Entwicklung und Betreuung zentraler Dashboards und Analysen zur Krankenversicherung via R Markdown, Shiny und Python für die Geschäftsleitung.</li>
+                <li lang="en"><strong>Inflation modelling:</strong> Forecasted exogenous inflation for the pricing rounds of mandatory health insurance (OKP), including special regulatory effects, using time series analysis (SARIMA) in R.</li>
+                <li lang="de"><strong>Inflationsmodellierung:</strong> Prognose der exogenen Inflation für OKP-Tarifrunden inklusive regulatorischer Sondereffekte mittels Zeitreihenanalysen (SARIMA) in R.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Skills -->
+        <section class="cv">
+            <h2><span lang="en">Skills</span><span lang="de">Kenntnisse</span></h2>
+            <ul class="points">
+                <li lang="en"><strong>Generative AI:</strong> RAG, AI agents, MCP servers, prompt and context engineering, model evaluation</li>
+                <li lang="de"><strong>Generative AI:</strong> RAG, AI Agents, MCP-Server, Prompt- und Context-Engineering, Modell-Evaluation</li>
+                <li lang="en"><strong>Machine learning:</strong> Scikit-learn, LightGBM, PyTorch, NLP, statistical modelling, time series analysis</li>
+                <li lang="de"><strong>Machine Learning:</strong> Scikit-learn, LightGBM, PyTorch, NLP, Statistische Modellierung, Zeitreihenanalyse</li>
+                <li lang="en"><strong>Cloud &amp; DevOps:</strong> Azure (ML, App Service, Artifacts, Synapse, Fabric), Docker, Git, CI/CD, MLOps</li>
+                <li lang="de"><strong>Cloud &amp; DevOps:</strong> Azure (ML, App Service, Artifacts, Synapse, Fabric), Docker, Git, CI/CD, MLOps</li>
+                <li lang="en"><strong>Programming &amp; data:</strong> Python (FastAPI, Pydantic, Streamlit), SQL, R, C#, Spark, PostgreSQL</li>
+                <li lang="de"><strong>Programmierung &amp; Daten:</strong> Python (FastAPI, Pydantic, Streamlit), SQL, R, C#, Spark, PostgreSQL</li>
+                <li lang="en"><strong>Languages:</strong> German (native), English (fluent)</li>
+                <li lang="de"><strong>Sprachen:</strong> Deutsch (Muttersprache), Englisch (fliessend)</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Education -->
+        <section class="cv">
+            <h2><span lang="en">Education</span><span lang="de">Ausbildung</span></h2>
+
+            <h3>MSc Data Science</h3>
+            <p>University of Amsterdam, Amsterdam</p>
+            <p class="date"><span lang="en">Graduated September 2022</span><span lang="de">Abschluss September 2022</span></p>
+            <ul class="points">
+                <li lang="en"><strong>Grade:</strong> 8.2 / 10.0</li>
+                <li lang="de"><strong>Note:</strong> 8.2 / 10.0</li>
+                <li lang="en"><strong>Relevant courses:</strong> Applied Machine Learning, Big Data, Applied Forecasting in Complex Systems, Statistics, Simulations &amp; Optimisations, Fundamentals of Data Science, Causal Data Science</li>
+                <li lang="de"><strong>Relevante Kurse:</strong> Applied Machine Learning, Big Data, Applied Forecasting in Complex Systems, Statistics, Simulations &amp; Optimisations, Fundamentals of Data Science, Causal Data Science</li>
+            </ul>
+
+            <h3><span lang="en">BSc Industrial Engineering</span><span lang="de">BSc Wirtschaftsingenieurwesen</span></h3>
+            <p>ZHAW School of Engineering, Winterthur</p>
+            <p class="date"><span lang="en">Graduated September 2021</span><span lang="de">Abschluss September 2021</span></p>
+            <ul class="points">
+                <li lang="en"><strong>Grade:</strong> 5.3 / 6.0</li>
+                <li lang="de"><strong>Note:</strong> 5.3 / 6.0</li>
+                <li lang="en"><strong>Relevant courses:</strong> Calculus, Linear Algebra, Probability and Statistics, Stochastic Processes, Statistical Modelling, Statistical Data Mining, Econometrics, Risk Engineering, Mathematics of Financial Markets, Advanced Methods in Statistical Modelling, Financial Engineering</li>
+                <li lang="de"><strong>Relevante Kurse:</strong> Analysis, Lineare Algebra, Wahrscheinlichkeit und Statistik, Stochastische Prozesse, Statistische Modellierung, Statistisches Data Mining, Ökonometrie, Risk Engineering, Mathematik der Finanzmärkte, Advanced Methods in Statistical Modelling, Financial Engineering</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>

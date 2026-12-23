@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-en="About me | damajojung" data-de="Über mich | damajojung">About me | damajojung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js"></script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><span lang="en">Home</span><span lang="de">Start</span></a>
+
+            <details name="menu">
+                <summary class="active"><span lang="en">About</span><span lang="de">Über mich</span></summary>
+                <div class="dropdown">
+                    <a href="about.html" aria-current="page"><span lang="en">About me</span><span lang="de">Über
+                            mich</span></a>
+                    <a href="cv.html"><span lang="en">CV</span><span lang="de">Lebenslauf</span></a>
+                </div>
+            </details>
+
+            <details name="menu">
+                <summary>Portfolio</summary>
+                <div class="dropdown">
+                    <a href="portfolio/investment-simulator.html"><span lang="en">Investment Simulator</span><span
+                            lang="de">Investment-Simulator</span></a>
+                    <a href="portfolio/modus_operandi.html">Modus Operandi</a>
+                </div>
+            </details>
+
+            <button type="button" id="lang-toggle">
+                <span class="eng">ENG</span>/<span class="deu">DEU</span>
+            </button>
+            <button type="button" id="theme-toggle"></button>
+        </nav>
+    </header>
+
+    <main>
+        <h1><span lang="en">About me</span><span lang="de">Über mich</span></h1>
+
+        <!-- Intro: photo and a sentence about me -->
+        <img class="portrait" src="images/dj.jpg" alt="DJ">
+        <p lang="en">Hi, I am David, a Data Scientist living in Winterthur, Switzerland. I love spending time in nature
+            and doing sports.</p>
+        <p lang="de">Hallo, ich bin David, Data Scientist von Beruf und wohnhaft in Winterthur, Schweiz. Ich liebe
+            es, Zeit in der Natur zu verbringen und Sport zu treiben.</p>
+
+        <hr>
+
+        <!-- Hobby 1: Kyokushin -->
+        <section>
+            <h2>Kyokushin</h2>
+
+            <div class="hobby">
+                <div class="hobby-logo">
+                    <img class="only-light" src="images/kyokushin-black.svg" alt="極真会 (Kyokushinkai)">
+                    <img class="only-dark" src="images/kyokushin-white.svg" alt="極真会 (Kyokushinkai)">
+                </div>
+                <div>
+                    <p lang="en">I love doing Kyokushin, a full-contact style of karate founded by Masutatsu Oyama. It
+                        challenges me physically and mentally, reminds me of the importance of being in the moment,
+                        having discipline and focus and lets me connect with many different people.</p>
+                    <p lang="de">Ich liebe Kyokushin, einen Vollkontakt-Karatestil, der von Masutatsu Oyama gegründet
+                        wurde. Er fordert mich körperlich und mental, erinnert mich an die Wichtigkeit, im Moment zu
+                        sein, Disziplin und Fokus zu haben und lässt mich mit vielen verschiedenen Leuten in Verbindung
+                        treten.</p>
+                </div>
+            </div>
+
+            <h3><span lang="en">My current progress</span><span lang="de">Mein aktueller Stand</span></h3>
+
+            <!-- New belt? Move class="current" aria-current="step" to the next <li> -->
+            <ol class="belts">
+                <li class="current" aria-current="step">
+                    <button type="button" class="belt" style="--belt: var(--belt-white)">
+                        <span class="belt-info">
+                            <span lang="en"><strong>White:</strong> purity and the potential of a new beginning.</span>
+                            <span lang="de"><strong>Weiss:</strong> Reinheit und das Potenzial des Neuanfangs.</span>
+                        </span>
+                    </button>
+                </li>
+                <li>
+                    <button type="button" class="belt" style="--belt: var(--belt-orange)">
+                        <span class="belt-info">
+                            <span lang="en"><strong>Orange:</strong> stability, like the earth you stand on.</span>
+                            <span lang="de"><strong>Orange:</strong> Stabilität, wie die Erde, auf der man steht.</span>
+                        </span>
+                    </button>
+                </li>
+                <li>
+                    <button type="button" class="belt" style="--belt: var(--belt-blue)">
+                        <span class="belt-info">
+                            <span lang="en"><strong>Blue:</strong> fluidity and adaptability, like water.</span>
+                            <span lang="de"><strong>Blau:</strong> Beweglichkeit und Anpassung, wie Wasser.</span>
+                        </span>
+                    </button>
+                </li>
+                <li>
+                    <button type="button" class="belt" style="--belt: var(--belt-yellow)">
+                        <span class="belt-info">
+                            <span lang="en"><strong>Yellow:</strong> assertiveness and growing confidence.</span>
+                            <span lang="de"><strong>Gelb:</strong> Durchsetzungskraft und wachsendes
+                                Selbstvertrauen.</span>
+                        </span>
+                    </button>
+                </li>
+                <li>
+                    <button type="button" class="belt" style="--belt: var(--belt-green)">
+                        <span class="belt-info">
+                            <span lang="en"><strong>Green:</strong> strength combined with sensitivity.</span>
+                            <span lang="de"><strong>Grün:</strong> Kraft, verbunden mit Feingefühl.</span>
+                        </span>
+                    </button>
+                </li>
+                <li>
+                    <button type="button" class="belt" style="--belt: var(--belt-brown)">
+                        <span class="belt-info">
+                            <span lang="en"><strong>Brown:</strong> maturity and putting skill into practice.</span>
+                            <span lang="de"><strong>Braun:</strong> Reife und die praktische Anwendung des
+                                Könnens.</span>
+                        </span>
+                    </button>
+                </li>
+                <li>
+                    <button type="button" class="belt" style="--belt: var(--belt-black)">
+                        <span class="belt-info">
+                            <span lang="en"><strong>Black:</strong> mastering the basics, and starting to truly
+                                learn.</span>
+                            <span lang="de"><strong>Schwarz:</strong> gemeisterte Grundlagen und den Beginn des wahren
+                                Lernens.</span>
+                        </span>
+                    </button>
+                </li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- Hobby 2: Gym -->
+        <section>
+            <h2><span lang="en">Gym</span><span lang="de">Fitness</span></h2>
+            <p lang="en">I also enjoy going to the gym. Leaving my phone at home lets me focus on my body and mind
+                without distractions. Therefore, going to the gym is like a meditation for me. Moreover, it helps me to
+                unwind after a long day of coding and build the strength I need to practice karate.</p>
+            <p lang="de">Ich gehe auch gerne ins Fitnessstudio. Wenn ich mein Handy zu Hause lasse, kann ich mich auf
+                meinen Körper und meinen Geist konzentrieren, ohne Störungen. Deshalb ist das Fitnessstudio für mich wie
+                eine Meditation. Ausserdem helfen mir die Übungen, nach einem langen Tag Programmieren zu entspannen und
+                die Kraft zu trainieren, die ich für Karate brauche.</p>
+        </section>
+
+        <hr>
+
+        <!-- Hobby 3: Drums -->
+        <section>
+            <h2><span lang="en">Drums</span><span lang="de">Schlagzeug</span></h2>
+            <p lang="en">In order to sprinkle some creativity into my life, I started to play drums. I love the feeling
+                of being able to express myself through music and the feeling of being able to connect with others
+                through music.</p>
+            <p lang="de">Um etwas Kreativität in mein Leben zu bringen, habe ich begonnen, Schlagzeug zu spielen. Ich
+                liebe das Gefühl, mich durch Musik auszudrücken und das Gefühl, mit anderen durch Musik in Verbindung zu
+                treten.</p>
+        </section>
+    </main>
+</body>
+
+</html>
