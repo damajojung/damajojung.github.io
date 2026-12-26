@@ -401,6 +401,12 @@ body:has(.home) {
     background: var(--background);
 }
 
+/* Subtitles below the page title */
+main h1 + p,
+main h1 + p + p {
+    text-align: center;
+}
+
 main p.center {
     margin: 2rem auto;
     text-align: center;
@@ -437,6 +443,25 @@ figcaption {
 
 .figure-row figure {
     margin: 0;
+}
+
+/* Simple table, e.g. for results */
+table {
+    margin: 2rem auto;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 0.5rem 1.5rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+th:last-child,
+td:last-child {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
 }
 
 /* Only show the text in the selected language */

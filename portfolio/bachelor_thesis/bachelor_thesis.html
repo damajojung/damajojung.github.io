@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-en="Bachelor Thesis | damajojung" data-de="Bachelorarbeit | damajojung">Bachelor Thesis | damajojung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="../../css/style.css">
+    <script src="../../js/main.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../../index.html"><span lang="en">Home</span><span lang="de">Start</span></a>
+
+            <details name="menu">
+                <summary><span lang="en">About</span><span lang="de">Über mich</span></summary>
+                <div class="dropdown">
+                    <a href="../../about.html"><span lang="en">About me</span><span lang="de">Über mich</span></a>
+                    <a href="../../cv.html"><span lang="en">CV</span><span lang="de">Lebenslauf</span></a>
+                </div>
+            </details>
+
+            <details name="menu">
+                <summary class="active">Portfolio</summary>
+                <div class="dropdown">
+                    <a href="../../portfolio/investment_simulator/investment_simulator.html"><span lang="en">Investment Simulator</span><span lang="de">Investment-Simulator</span></a>
+                    <a href="../../portfolio/modus_operandi/modus_operandi.html">Modus Operandi</a>
+                    <a href="../../portfolio/master_thesis/master_thesis.html"><span lang="en">Master Thesis</span><span lang="de">Masterarbeit</span></a>
+                    <a href="../../portfolio/sales_forecasting/sales_forecasting.html"><span lang="en">Sales Forecasting</span><span lang="de">Absatzprognose</span></a>
+                    <a href="../../portfolio/telegram_bot/telegram_bot.html"><span lang="en">Telegram Bot</span><span lang="de">Telegram-Bot</span></a>
+                    <a href="../../portfolio/bachelor_thesis/bachelor_thesis.html" aria-current="page"><span lang="en">Bachelor Thesis</span><span lang="de">Bachelorarbeit</span></a>
+                </div>
+            </details>
+
+            <button type="button" id="lang-toggle">
+                <span class="eng">ENG</span>/<span class="deu">DEU</span>
+            </button>
+            <button type="button" id="theme-toggle"></button>
+        </nav>
+    </header>
+
+    <main>
+        <h1><span lang="en">Bachelor Thesis</span><span lang="de">Bachelorarbeit</span></h1>
+        <p><span lang="en">Bayesian models for insurance claims reserving</span><span lang="de">Bayessche Modelle für die Schadenreservierung von Versicherungen</span></p>
+        <p><span lang="en">ZHAW School of Engineering, Industrial Engineering, 2021</span><span lang="de">ZHAW School of Engineering, Wirtschaftsingenieurwesen, 2021</span></p>
+
+        <hr>
+
+        <!-- Problem -->
+        <section>
+            <h2><span lang="en">The Problem</span><span lang="de">Das Problem</span></h2>
+            <p lang="en">After an accident, it can take years until an insurance company has paid everything. Some claims are reported late, others stay open for a long time. The insurer still has to know today how much money to set aside. This is called claims reserving.</p>
+            <p lang="de">Nach einem Unfall kann es Jahre dauern, bis eine Versicherung alles bezahlt hat. Manche Schäden werden spät gemeldet, andere bleiben lange offen. Trotzdem muss die Versicherung schon heute wissen, wie viel Geld sie zurücklegen soll. Das nennt man Schadenreservierung.</p>
+        </section>
+
+        <!-- Idea -->
+        <section>
+            <h2><span lang="en">The Idea</span><span lang="de">Die Idee</span></h2>
+            <p lang="en">Traditional methods such as chain ladder continue the pattern of past payments. The thesis looked at another approach: compartmental models. They treat claims like water flowing through several tanks, from not yet reported, to reported and open, to paid. Differential equations describe how fast it flows.</p>
+            <p lang="de">Traditionelle Methoden wie Chain Ladder schreiben das Muster früherer Zahlungen fort. Die Arbeit befasste sich mit einem anderen Ansatz: Kompartimentmodellen. Sie behandeln Schäden wie Wasser, das durch mehrere Tanks fliesst: von noch nicht gemeldet über gemeldet und offen bis zu bezahlt. Differentialgleichungen beschreiben, wie schnell es fliesst.</p>
+            <figure>
+                <a href="documents/claims_over_time.png" target="_blank" rel="noopener"><img src="documents/claims_over_time.png" width="1440" height="768" alt="Line chart over 15 years: claims not yet reported fall, open claims rise and fall, paid claims rise and level off"></a>
+                <figcaption><span lang="en">How claims move through the model over time. In this example, 75% of the reported amount is paid in the end.</span><span lang="de">Wie sich Schäden im Modell über die Zeit bewegen. In diesem Beispiel werden am Ende 75% des gemeldeten Betrags bezahlt.</span></figcaption>
+            </figure>
+        </section>
+
+        <!-- Methods -->
+        <section>
+            <h2><span lang="en">The Methods</span><span lang="de">Die Methoden</span></h2>
+            <ul class="points">
+                <li lang="en"><strong>Traditional:</strong> Mack and Munich chain ladder for comparison.</li>
+                <li lang="de"><strong>Traditionell:</strong> Mack- und Munich-Chain-Ladder zum Vergleich.</li>
+                <li lang="en"><strong>Mixed-effects models:</strong> every accident year can differ, but all years learn from each other.</li>
+                <li lang="de"><strong>Gemischte Modelle:</strong> Jedes Schadenjahr kann anders sein, aber alle Jahre lernen voneinander.</li>
+                <li lang="en"><strong>Bayesian models:</strong> they include prior knowledge and show how uncertain a result is, not just a single number.</li>
+                <li lang="de"><strong>Bayessche Modelle:</strong> Sie berücksichtigen Vorwissen und zeigen, wie unsicher ein Resultat ist, statt nur eine einzelne Zahl zu liefern.</li>
+                <li lang="en"><strong>Interactive app:</strong> sliders show how each parameter changes the curves.</li>
+                <li lang="de"><strong>Interaktive App:</strong> Mit Schiebereglern sieht man, wie jeder Parameter die Kurven verändert.</li>
+            </ul>
+            <p lang="en">The models build on the work of Jake Morris (2016) and Markus Gesmann and Jake Morris (2020).</p>
+            <p lang="de">Die Modelle bauen auf den Arbeiten von Jake Morris (2016) sowie Markus Gesmann und Jake Morris (2020) auf.</p>
+        </section>
+
+        <!-- Technology -->
+        <section>
+            <h2><span lang="en">How It Is Built</span><span lang="de">Wie es gebaut ist</span></h2>
+            <p>R, Stan, brms, OpenBUGS, nlme, ChainLadder, Shiny</p>
+        </section>
+
+        <p class="center">
+            <a class="button" href="https://github.com/damajojung/Bachelor_Thesis" target="_blank" rel="noopener"><span lang="en">View the code on GitHub</span><span lang="de">Code auf GitHub ansehen</span></a>
+        </p>
+    </main>
+</body>
+</html>

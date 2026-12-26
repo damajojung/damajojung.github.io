@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-en="Telegram Bot | damajojung" data-de="Telegram-Bot | damajojung">Telegram Bot | damajojung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="../../css/style.css">
+    <script src="../../js/main.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../../index.html"><span lang="en">Home</span><span lang="de">Start</span></a>
+
+            <details name="menu">
+                <summary><span lang="en">About</span><span lang="de">Über mich</span></summary>
+                <div class="dropdown">
+                    <a href="../../about.html"><span lang="en">About me</span><span lang="de">Über mich</span></a>
+                    <a href="../../cv.html"><span lang="en">CV</span><span lang="de">Lebenslauf</span></a>
+                </div>
+            </details>
+
+            <details name="menu">
+                <summary class="active">Portfolio</summary>
+                <div class="dropdown">
+                    <a href="../../portfolio/investment_simulator/investment_simulator.html"><span lang="en">Investment Simulator</span><span lang="de">Investment-Simulator</span></a>
+                    <a href="../../portfolio/modus_operandi/modus_operandi.html">Modus Operandi</a>
+                    <a href="../../portfolio/master_thesis/master_thesis.html"><span lang="en">Master Thesis</span><span lang="de">Masterarbeit</span></a>
+                    <a href="../../portfolio/sales_forecasting/sales_forecasting.html"><span lang="en">Sales Forecasting</span><span lang="de">Absatzprognose</span></a>
+                    <a href="../../portfolio/telegram_bot/telegram_bot.html" aria-current="page"><span lang="en">Telegram Bot</span><span lang="de">Telegram-Bot</span></a>
+                    <a href="../../portfolio/bachelor_thesis/bachelor_thesis.html"><span lang="en">Bachelor Thesis</span><span lang="de">Bachelorarbeit</span></a>
+                </div>
+            </details>
+
+            <button type="button" id="lang-toggle">
+                <span class="eng">ENG</span>/<span class="deu">DEU</span>
+            </button>
+            <button type="button" id="theme-toggle"></button>
+        </nav>
+    </header>
+
+    <main>
+        <h1><span lang="en">Telegram Bot</span><span lang="de">Telegram-Bot</span></h1>
+        <p><span lang="en">A small bot that sends market charts and alerts to my phone</span><span lang="de">Ein kleiner Bot, der Marktgrafiken und Warnungen auf mein Handy schickt</span></p>
+        <p><span lang="en">Personal project, 2026</span><span lang="de">Persönliches Projekt, 2026</span></p>
+
+        <hr>
+
+        <!-- Idea -->
+        <section>
+            <h2><span lang="en">The Project</span><span lang="de">Das Projekt</span></h2>
+            <p lang="en">I wanted to check the markets quickly, without opening several websites. So I built a Telegram bot: I send it a keyword, and it answers with an up-to-date chart. It runs at home on a Raspberry Pi, a computer the size of a credit card.</p>
+            <p lang="de">Ich wollte die Märkte schnell im Blick haben, ohne mehrere Webseiten zu öffnen. Deshalb habe ich einen Telegram-Bot gebaut: Ich schicke ihm ein Stichwort, und er antwortet mit einer aktuellen Grafik. Er läuft bei mir zu Hause auf einem Raspberry Pi, einem Computer in der Grösse einer Kreditkarte.</p>
+        </section>
+
+        <!-- Features -->
+        <section>
+            <h2><span lang="en">What It Can Do</span><span lang="de">Was er kann</span></h2>
+            <ul class="points">
+                <li lang="en"><strong>Charts on request:</strong> shares, cryptocurrencies, and typical patterns such as US election years.</li>
+                <li lang="de"><strong>Grafiken auf Abruf:</strong> Aktien, Kryptowährungen und typische Muster wie US-Wahljahre.</li>
+                <li lang="en"><strong>Risk scores:</strong> a value from 0 to 100 for Bitcoin, the S&amp;P 500, a world fund (VT), gold and silver.</li>
+                <li lang="de"><strong>Risikowerte:</strong> ein Wert von 0 bis 100 für Bitcoin, den S&amp;P 500, einen Weltfonds (VT), Gold und Silber.</li>
+                <li lang="en"><strong>Daily check:</strong> every morning at 6:30 it calculates all scores, but only writes to me if one is unusually high or low.</li>
+                <li lang="de"><strong>Täglicher Check:</strong> Jeden Morgen um 6:30 Uhr berechnet er alle Werte, meldet sich aber nur, wenn einer ungewöhnlich hoch oder tief ist.</li>
+                <li lang="en"><strong>Self-check:</strong> once a month it tests whether all data sources still work.</li>
+                <li lang="de"><strong>Selbsttest:</strong> Einmal im Monat prüft er, ob alle Datenquellen noch funktionieren.</li>
+            </ul>
+        </section>
+
+        <!-- Risk score -->
+        <section>
+            <h2><span lang="en">The Risk Score</span><span lang="de">Der Risikowert</span></h2>
+            <p lang="en">The score shows whether a price is high or low compared with its own history. For the world fund, it combines six signals, for example the distance to the long-term trend, the distance to the 200-day average and the distance to the highest price so far. Each signal is compared with all past values and then weighted.</p>
+            <p lang="de">Der Wert zeigt, ob ein Preis im Vergleich zur eigenen Geschichte hoch oder tief ist. Beim Weltfonds kombiniert er sechs Signale, zum Beispiel den Abstand zum langfristigen Trend, zum 200-Tage-Durchschnitt und zum bisherigen Höchststand. Jedes Signal wird mit allen früheren Werten verglichen und dann gewichtet.</p>
+            <figure>
+                <a href="documents/world_risk_score.png" target="_blank" rel="noopener"><img src="documents/world_risk_score.png" width="1713" height="1027" alt="Chart of the VT price since 2009, coloured by risk score, with the score from 0 to 100 below"></a>
+                <figcaption><span lang="en">The world fund VT: price at the top, risk score below. Blue means low, red means high.</span><span lang="de">Der Weltfonds VT: oben der Preis, unten der Risikowert. Blau bedeutet tief, rot bedeutet hoch.</span></figcaption>
+            </figure>
+            <figure>
+                <a href="documents/sp500_midterm_years.png" target="_blank" rel="noopener"><img src="documents/sp500_midterm_years.png" width="1000" height="500" alt="Chart of the S&amp;P 500 return over the year in US midterm election years"></a>
+                <figcaption><span lang="en">How the S&amp;P 500 developed in years with US midterm elections.</span><span lang="de">Wie sich der S&amp;P 500 in Jahren mit US-Zwischenwahlen entwickelt hat.</span></figcaption>
+            </figure>
+        </section>
+
+        <!-- Technology -->
+        <section>
+            <h2><span lang="en">How It Is Built</span><span lang="de">Wie es gebaut ist</span></h2>
+            <p>Python, pandas, Matplotlib, yfinance, Binance API, Telegram API, uv, Raspberry Pi</p>
+            <p lang="en">The bot runs as a service on the Raspberry Pi. New charts are easy to add: one function and one new keyword are enough.</p>
+            <p lang="de">Der Bot läuft als Dienst auf dem Raspberry Pi. Neue Grafiken lassen sich leicht ergänzen: Eine Funktion und ein neues Stichwort genügen.</p>
+            <p lang="en">The scores only describe the past and cannot predict prices. They are not financial advice.</p>
+            <p lang="de">Die Werte beschreiben nur die Vergangenheit und können keine Preise vorhersagen. Sie sind keine Anlageberatung.</p>
+        </section>
+
+    </main>
+</body>
+</html>

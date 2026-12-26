@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-en="Sales Forecasting | damajojung" data-de="Absatzprognose | damajojung">Sales Forecasting | damajojung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="../../css/style.css">
+    <script src="../../js/main.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../../index.html"><span lang="en">Home</span><span lang="de">Start</span></a>
+
+            <details name="menu">
+                <summary><span lang="en">About</span><span lang="de">Über mich</span></summary>
+                <div class="dropdown">
+                    <a href="../../about.html"><span lang="en">About me</span><span lang="de">Über mich</span></a>
+                    <a href="../../cv.html"><span lang="en">CV</span><span lang="de">Lebenslauf</span></a>
+                </div>
+            </details>
+
+            <details name="menu">
+                <summary class="active">Portfolio</summary>
+                <div class="dropdown">
+                    <a href="../../portfolio/investment_simulator/investment_simulator.html"><span lang="en">Investment Simulator</span><span lang="de">Investment-Simulator</span></a>
+                    <a href="../../portfolio/modus_operandi/modus_operandi.html">Modus Operandi</a>
+                    <a href="../../portfolio/master_thesis/master_thesis.html"><span lang="en">Master Thesis</span><span lang="de">Masterarbeit</span></a>
+                    <a href="../../portfolio/sales_forecasting/sales_forecasting.html" aria-current="page"><span lang="en">Sales Forecasting</span><span lang="de">Absatzprognose</span></a>
+                    <a href="../../portfolio/telegram_bot/telegram_bot.html"><span lang="en">Telegram Bot</span><span lang="de">Telegram-Bot</span></a>
+                    <a href="../../portfolio/bachelor_thesis/bachelor_thesis.html"><span lang="en">Bachelor Thesis</span><span lang="de">Bachelorarbeit</span></a>
+                </div>
+            </details>
+
+            <button type="button" id="lang-toggle">
+                <span class="eng">ENG</span>/<span class="deu">DEU</span>
+            </button>
+            <button type="button" id="theme-toggle"></button>
+        </nav>
+    </header>
+
+    <main>
+        <h1><span lang="en">Sales Forecasting</span><span lang="de">Absatzprognose</span></h1>
+        <p><span lang="en">Predicting four weeks of food sales for a Walmart store</span><span lang="de">Vier Wochen Lebensmittelverkäufe eines Walmart-Ladens vorhersagen</span></p>
+        <p><span lang="en">University of Amsterdam, Applied Forecasting in Complex Systems, 2021</span><span lang="de">Universität Amsterdam, Applied Forecasting in Complex Systems, 2021</span></p>
+        <p class="center">
+            <a class="button" href="documents/Sales_Forecasting_Report.pdf" target="_blank" rel="noopener"><span lang="en">Read the full report (PDF)</span><span lang="de">Ganzen Bericht lesen (PDF)</span></a>
+        </p>
+
+        <hr>
+
+        <!-- Problem -->
+        <section>
+            <h2><span lang="en">The Project</span><span lang="de">Das Projekt</span></h2>
+            <p lang="en">A shop that orders too little loses sales. A shop that orders too much pays for storage and throws food away. Good sales forecasts help to find the right amount.</p>
+            <p lang="de">Wer als Laden zu wenig bestellt, verliert Umsatz. Wer zu viel bestellt, bezahlt für die Lagerung und wirft Lebensmittel weg. Gute Absatzprognosen helfen, die richtige Menge zu finden.</p>
+            <p lang="en">As a team of four, we predicted the next 28 days of sales for every product in the food department of a Walmart store in Texas. We wanted a method that is not only accurate, but also simple and fast enough for thousands of products.</p>
+            <p lang="de">Zu viert haben wir für jedes Produkt der Lebensmittelabteilung eines Walmart-Ladens in Texas die Verkäufe der nächsten 28 Tage vorhergesagt. Gesucht war eine Methode, die nicht nur genau ist, sondern auch einfach und schnell genug für Tausende von Produkten.</p>
+        </section>
+
+        <!-- Data -->
+        <section>
+            <h2><span lang="en">The Data</span><span lang="de">Die Daten</span></h2>
+            <p lang="en">The data covers 823 products over 1,943 days, a bit more than five years. The total sales show a clear yearly pattern, and every year on Christmas Day they drop to zero because the shop is closed.</p>
+            <p lang="de">Die Daten umfassen 823 Produkte über 1'943 Tage, also etwas mehr als fünf Jahre. Die gesamten Verkäufe zeigen ein klares Jahresmuster und fallen jedes Jahr am 25. Dezember auf null, weil der Laden geschlossen ist.</p>
+            <figure>
+                <a href="documents/all_sales.png" target="_blank" rel="noopener"><img src="documents/all_sales.png" width="1200" height="977" alt="Line chart of total daily food sales from 2011 to 2016 with a slight upward trend"></a>
+                <figcaption><span lang="en">Total sales per day, with a slight upward trend (blue line).</span><span lang="de">Gesamte Verkäufe pro Tag, mit leichtem Aufwärtstrend (blaue Linie).</span></figcaption>
+            </figure>
+            <p lang="en">Single products are much harder to predict. Many are not sold at all on most days, some have sudden peaks, and others were only added later.</p>
+            <p lang="de">Einzelne Produkte sind viel schwieriger vorherzusagen. Viele werden an den meisten Tagen gar nicht verkauft, einige haben plötzliche Spitzen, und andere kamen erst später ins Sortiment.</p>
+            <figure>
+                <a href="documents/three_products.png" target="_blank" rel="noopener"><img src="documents/three_products.png" width="1200" height="825" alt="Line chart of daily sales of three products, one with a very high peak"></a>
+                <figcaption><span lang="en">Daily sales of three products: every product behaves differently.</span><span lang="de">Tägliche Verkäufe von drei Produkten: Jedes Produkt verhält sich anders.</span></figcaption>
+            </figure>
+        </section>
+
+        <!-- Results -->
+        <section>
+            <h2><span lang="en">The Results</span><span lang="de">Die Resultate</span></h2>
+            <p lang="en">We compared simple methods, such as always predicting the average, with three more advanced ones. The table shows the best version of each method. A lower error is better.</p>
+            <p lang="de">Wir haben einfache Methoden, zum Beispiel immer den Durchschnitt vorherzusagen, mit drei aufwendigeren verglichen. Die Tabelle zeigt die jeweils beste Variante jeder Methode. Je kleiner der Fehler, desto besser.</p>
+            <table>
+                <thead><tr><th scope="col"><span lang="en">Method</span><span lang="de">Methode</span></th><th scope="col"><span lang="en">Error (RMSE)</span><span lang="de">Fehler (RMSE)</span></th></tr></thead>
+                <tbody>
+                    <tr><td>ARIMA</td><td>1.827</td></tr>
+                    <tr><td>Croston</td><td>1.889</td></tr>
+                    <tr><td><span lang="en">Poisson regression</span><span lang="de">Poisson-Regression</span></td><td>2.080</td></tr>
+                    <tr><td><span lang="en">Mean</span><span lang="de">Mittelwert</span></td><td>2.113</td></tr>
+                    <tr><td><span lang="en">Seasonal naïve</span><span lang="de">Saisonal naiv</span></td><td>2.322</td></tr>
+                    <tr><td><span lang="en">Naïve</span><span lang="de">Naiv</span></td><td>2.340</td></tr>
+                    <tr><td>Drift</td><td>2.349</td></tr>
+                </tbody>
+            </table>
+            <p lang="en">ARIMA was the most accurate, but also the slowest. We recommended Croston, a method made for products that are only sold now and then. It is almost as accurate, simpler, and needs less than a minute for all products.</p>
+            <p lang="de">ARIMA war am genauesten, aber auch am langsamsten. Empfohlen haben wir Croston, eine Methode für Produkte, die nur ab und zu verkauft werden. Sie ist fast so genau, einfacher und braucht für alle Produkte weniger als eine Minute.</p>
+            <p lang="en">There are limits: our computers were too slow for a full ARIMA search or for neural networks. Prices and special events could also improve the forecasts.</p>
+            <p lang="de">Es gibt auch Grenzen: Für eine vollständige ARIMA-Suche oder neuronale Netze waren unsere Computer zu langsam. Auch Preise und besondere Ereignisse könnten die Prognosen noch verbessern.</p>
+        </section>
+
+        <hr>
+
+        <p><span lang="en">A team project with Pierre Blanchet, Mannes Mokkenstorm and Ella Cordus.</span><span lang="de">Ein Teamprojekt mit Pierre Blanchet, Mannes Mokkenstorm und Ella Cordus.</span></p>
+        <p class="center">
+            <a class="button" href="documents/Sales_Forecasting_Report.pdf" target="_blank" rel="noopener"><span lang="en">Read the full report (PDF)</span><span lang="de">Ganzen Bericht lesen (PDF)</span></a>
+        </p>
+        <p class="center">
+            <a class="button" href="https://github.com/damajojung/AFCS_Final_Project" target="_blank" rel="noopener"><span lang="en">View the code on GitHub</span><span lang="de">Code auf GitHub ansehen</span></a>
+        </p>
+    </main>
+</body>
+</html>
