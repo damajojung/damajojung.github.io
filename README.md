@@ -2,11 +2,12 @@
 
 My personal website.
 
-## Japanese signs for the welcome page
+## Signs for the welcome page
 
 | Sign | Reading | Meaning | Image name | Used now |
 |---|---|---|---|---|
-| 成長 | seichō | Growth, including personal growth | `growth` | Yes |
+| ● | circle | A reminder to always commit fully to something | `circle` | Yes |
+| 成長 | seichō | Growth, including personal growth | `growth` | |
 | 道 | dō / michi | The way or path, as in karate-dō | `way` | |
 | 改善 | kaizen | Continuous improvement | `kaizen` | |
 | 初心 | shoshin | Beginner's mind | `shoshin` | |
@@ -24,4 +25,4 @@ In `index.html`, find the two `<img>` lines and replace the image name in both. 
 
 道 is a single character, so it looks bigger than the others. To make it smaller, change `height: 40vmin` under `.home img` in `css/style.css`, for example to `25vmin`.
 
-The signs are drawn with the free font [Yuji Boku](https://fonts.google.com/specimen/Yuji+Boku) (SIL Open Font License).
+The Japanese signs are drawn with the free font [Yuji Boku](https://fonts.google.com/specimen/Yuji+Boku) (SIL Open Font License).

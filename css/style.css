@@ -383,6 +383,62 @@ body:has(.home) {
     opacity: 1;
 }
 
+/* Button, e.g. to open a report */
+.button {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    font-family: var(--font-heading);
+    text-decoration: none;
+    color: var(--background);
+    background: var(--text);
+    border: 1px solid var(--text);
+    border-radius: 999px;
+}
+
+.button:hover,
+.button:focus-visible {
+    color: var(--text);
+    background: var(--background);
+}
+
+main p.center {
+    margin: 2rem auto;
+    text-align: center;
+}
+
+/* Project pictures: white card, so they are readable in dark mode too */
+figure {
+    margin: 2rem 0;
+}
+
+figure img {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    padding: 0.75rem;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+}
+
+figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.875rem;
+}
+
+/* Two pictures next to each other, below each other on phones */
+.figure-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.figure-row figure {
+    margin: 0;
+}
+
 /* Only show the text in the selected language */
 html[lang="en"] body [lang="de"],
 html[lang="de"] body [lang="en"] {

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-en="Modus Operandi | damajojung" data-de="Modus Operandi | damajojung">Modus Operandi | damajojung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="../../css/style.css">
+    <script src="../../js/main.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../../index.html"><span lang="en">Home</span><span lang="de">Start</span></a>
+
+            <details name="menu">
+                <summary><span lang="en">About</span><span lang="de">Über mich</span></summary>
+                <div class="dropdown">
+                    <a href="../../about.html"><span lang="en">About me</span><span lang="de">Über mich</span></a>
+                    <a href="../../cv.html"><span lang="en">CV</span><span lang="de">Lebenslauf</span></a>
+                </div>
+            </details>
+
+            <details name="menu">
+                <summary class="active">Portfolio</summary>
+                <div class="dropdown">
+                    <a href="../../portfolio/investment-simulator.html"><span lang="en">Investment Simulator</span><span lang="de">Investment-Simulator</span></a>
+                    <a href="../../portfolio/modus_operandi/modus_operandi.html" aria-current="page">Modus Operandi</a>
+                </div>
+            </details>
+
+            <button type="button" id="lang-toggle">
+                <span class="eng">ENG</span>/<span class="deu">DEU</span>
+            </button>
+            <button type="button" id="theme-toggle"></button>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Modus Operandi</h1>
+        <p><span lang="en">Finding patterns in Dutch court verdicts with unsupervised NLP</span><span lang="de">Muster in niederländischen Gerichtsurteilen finden mit unüberwachtem NLP</span></p>
+        <p><span lang="en">University of Amsterdam, Data Systems Project, 2022</span><span lang="de">Universität Amsterdam, Data Systems Project, 2022</span></p>
+        <p class="center">
+            <a class="button" href="documents/DSP_F5_def.pdf" target="_blank" rel="noopener"><span lang="en">Read the full report (PDF)</span><span lang="de">Ganzen Bericht lesen (PDF)</span></a>
+        </p>
+
+        <hr>
+
+        <!-- Problem and goal -->
+        <section>
+            <h2><span lang="en">The Project</span><span lang="de">Das Projekt</span></h2>
+            <p lang="en">A modus operandi is the particular way in which someone commits a crime. Crime analysts look for such patterns to understand crime better, but they often have to read large amounts of text by hand. This takes a lot of time, and important links can be missed.</p>
+            <p lang="de">Ein Modus Operandi ist die bestimmte Art und Weise, wie jemand eine Straftat begeht. Kriminalanalysten suchen nach solchen Mustern, um Kriminalität besser zu verstehen, müssen dafür aber oft grosse Textmengen von Hand lesen. Das braucht viel Zeit, und wichtige Zusammenhänge können übersehen werden.</p>
+            <p lang="en">For the Dutch Police Academy and the research organisation TNO, five of us built a prototype dashboard that gives analysts a first overview of such texts. Our research question: to what extent can unsupervised NLP algorithms extract patterns from unstructured crime data?</p>
+            <p lang="de">Für die niederländische Polizeiakademie und die Forschungsorganisation TNO haben wir zu fünft einen Dashboard-Prototyp entwickelt, der Analysten einen ersten Überblick über solche Texte gibt. Unsere Forschungsfrage: Inwieweit können unüberwachte NLP-Algorithmen Muster aus unstrukturierten Kriminaldaten extrahieren?</p>
+        </section>
+
+        <!-- Data -->
+        <section>
+            <h2><span lang="en">The Data</span><span lang="de">Die Daten</span></h2>
+            <p lang="en">Police data is confidential, so we collected public, anonymised criminal verdicts from rechtspraak.nl. From each verdict we kept the parts that describe the crime itself: the summary, the evidence and the indictment. The final data set contains 19,976 verdicts.</p>
+            <p lang="de">Polizeidaten sind vertraulich. Deshalb haben wir öffentliche, anonymisierte Strafurteile von rechtspraak.nl gesammelt. Aus jedem Urteil haben wir die Teile behalten, welche die Tat selbst beschreiben: Zusammenfassung, Beweise und Anklage. Der finale Datensatz umfasst 19'976 Urteile.</p>
+        </section>
+
+        <!-- Methods -->
+        <section>
+            <h2><span lang="en">The Methods</span><span lang="de">Die Methoden</span></h2>
+            <p lang="en">We cleaned the texts in Python and combined four methods, each with a different view of the data:</p>
+            <p lang="de">Wir haben die Texte in Python aufbereitet und vier Methoden kombiniert, die je einen anderen Blick auf die Daten bieten:</p>
+            <ul class="points">
+                <li lang="en"><strong>LDA:</strong> finds the topics in all verdicts. One verdict can belong to several topics.</li>
+                <li lang="de"><strong>LDA:</strong> findet die Themen in allen Urteilen. Ein Urteil kann zu mehreren Themen gehören.</li>
+                <li lang="en"><strong>LSA:</strong> finds words that are related in meaning and shows them as a network.</li>
+                <li lang="de"><strong>LSA:</strong> findet Wörter mit verwandter Bedeutung und zeigt sie als Netzwerk.</li>
+                <li lang="en"><strong>TF-IDF:</strong> shows which words matter most in a single verdict, and how this changes over time.</li>
+                <li lang="de"><strong>TF-IDF:</strong> zeigt, welche Wörter in einem einzelnen Urteil am wichtigsten sind und wie sich das über die Zeit verändert.</li>
+                <li lang="en"><strong>Scattertext:</strong> compares the words of two groups, for example two years.</li>
+                <li lang="de"><strong>Scattertext:</strong> vergleicht die Wörter zweier Gruppen, zum Beispiel zweier Jahre.</li>
+            </ul>
+        </section>
+
+        <!-- How LDA works -->
+        <section>
+            <h2><span lang="en">How LDA Sees a Verdict</span><span lang="de">Wie LDA ein Urteil sieht</span></h2>
+            <p lang="en">Imagine there are only three topics, one in each corner of a triangle. Every dot is a verdict: the closer it is to a corner, the more it is about that topic. The parameter α controls how the dots are spread. With a small α, most verdicts have one clear main topic, which is what you normally want for LDA.</p>
+            <p lang="de">Angenommen, es gibt nur drei Themen, eines in jeder Ecke eines Dreiecks. Jeder Punkt ist ein Urteil: Je näher er an einer Ecke liegt, desto mehr handelt es von diesem Thema. Der Parameter α steuert, wie die Punkte verteilt sind. Bei einem kleinen α haben die meisten Urteile ein klares Hauptthema, und das ist bei LDA normalerweise gewünscht.</p>
+            <div class="figure-row">
+                <figure>
+                    <a href="documents/diri_alpha1.jpeg" target="_blank" rel="noopener"><img src="documents/diri_alpha1.jpeg" width="449" height="385" alt="Triangle with dots spread evenly over the whole area"></a>
+                    <figcaption><span lang="en">α = 1: evenly spread</span><span lang="de">α = 1: gleichmässig verteilt</span></figcaption>
+                </figure>
+                <figure>
+                    <a href="documents/diri_alpha0.1.jpeg" target="_blank" rel="noopener"><img src="documents/diri_alpha0.1.jpeg" width="449" height="385" alt="Triangle with most dots close to the corners and edges"></a>
+                    <figcaption><span lang="en">α = 0.1: close to the corners</span><span lang="de">α = 0.1: nahe bei den Ecken</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Scattertext -->
+        <section>
+            <h2><span lang="en">Comparing 2018 and 2021</span><span lang="de">2018 und 2021 im Vergleich</span></h2>
+            <p lang="en">Every dot is a word (in Dutch). The higher it is, the more often it appears in 2018. The further right it is, the more often it appears in 2021. The most interesting words are far away from the diagonal, because they are typical of one year.</p>
+            <p lang="de">Jeder Punkt ist ein Wort (auf Niederländisch). Je höher er liegt, desto häufiger kommt das Wort 2018 vor. Je weiter rechts er liegt, desto häufiger kommt es 2021 vor. Am spannendsten sind Wörter weit weg von der Diagonale, weil sie für ein Jahr typisch sind.</p>
+            <figure>
+                <a href="documents/years_18_21.png" target="_blank" rel="noopener"><img src="documents/years_18_21.png" width="1200" height="687" alt="Scatter plot of word frequencies in verdicts from 2018 and 2021, with lists of the most typical words per year"></a>
+                <figcaption><span lang="en">Typical of 2018: <i>geldautomaat</i> (cash machine), <i>hennep</i> (cannabis). Typical of 2021: <i>kenteken</i> (number plate), <i>voertuig</i> (vehicle). Click to enlarge.</span><span lang="de">Typisch für 2018: <i>geldautomaat</i> (Geldautomat), <i>hennep</i> (Hanf). Typisch für 2021: <i>kenteken</i> (Kontrollschild), <i>voertuig</i> (Fahrzeug). Zum Vergrössern anklicken.</span></figcaption>
+            </figure>
+        </section>
+
+        <!-- Results -->
+        <section>
+            <h2><span lang="en">What We Found</span><span lang="de">Was wir herausgefunden haben</span></h2>
+            <p lang="en">The tool can find patterns in unstructured crime texts and gives analysts a useful first overview. Neither topic model was always better: by coherence score (c_v), LDA was ahead on five of our nine data sets and LSA on four. That is why the tool offers both. It is not limited to crime and could be used for other texts too.</p>
+            <p lang="de">Das Tool kann Muster in unstrukturierten Kriminaltexten finden und gibt Analysten einen nützlichen ersten Überblick. Keines der beiden Themenmodelle war immer besser: Beim Kohärenzwert (c_v) lag LDA bei fünf von neun Datensätzen vorne, LSA bei vier. Deshalb bietet das Tool beide an. Es ist nicht auf Kriminalität beschränkt und könnte auch für andere Texte genutzt werden.</p>
+            <p lang="en">There are limits: courts structure their verdicts differently, so some could not be included and the data is partly biased. The tool helps to understand trends in court cases, but it is not suitable for predictive policing.</p>
+            <p lang="de">Es gibt auch Grenzen: Gerichte strukturieren ihre Urteile unterschiedlich. Deshalb konnten nicht alle berücksichtigt werden, und die Daten sind teilweise verzerrt. Das Tool hilft, Trends in Gerichtsfällen zu verstehen, eignet sich aber nicht für Predictive Policing.</p>
+        </section>
+
+        <hr>
+
+        <p><span lang="en">A team project with Eveline Kalff, Lizzy Da Rocha Bazilio, Lois Rink and Mannes Mokkenstorm.</span><span lang="de">Ein Teamprojekt mit Eveline Kalff, Lizzy Da Rocha Bazilio, Lois Rink und Mannes Mokkenstorm.</span></p>
+        <p class="center">
+            <a class="button" href="documents/DSP_F5_def.pdf" target="_blank" rel="noopener"><span lang="en">Read the full report (PDF)</span><span lang="de">Ganzen Bericht lesen (PDF)</span></a>
+        </p>
+    </main>
+</body>
+</html>
