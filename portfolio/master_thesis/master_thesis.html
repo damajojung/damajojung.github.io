@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-en="Master Thesis | damajojung" data-de="Masterarbeit | damajojung">Master Thesis | damajojung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="../../css/style.css">
+    <script src="../../js/main.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../../index.html"><span lang="en">Home</span><span lang="de">Start</span></a>
+
+            <details name="menu">
+                <summary><span lang="en">About</span><span lang="de">Über mich</span></summary>
+                <div class="dropdown">
+                    <a href="../../about.html"><span lang="en">About me</span><span lang="de">Über mich</span></a>
+                    <a href="../../cv.html"><span lang="en">CV</span><span lang="de">Lebenslauf</span></a>
+                </div>
+            </details>
+
+            <details name="menu">
+                <summary class="active">Portfolio</summary>
+                <div class="dropdown">
+                    <a href="../../portfolio/investment_simulator/investment_simulator.html"><span lang="en">Investment Simulator</span><span lang="de">Investment-Simulator</span></a>
+                    <a href="../../portfolio/modus_operandi/modus_operandi.html">Modus Operandi</a>
+                    <a href="../../portfolio/master_thesis/master_thesis.html" aria-current="page"><span lang="en">Master Thesis</span><span lang="de">Masterarbeit</span></a>
+                </div>
+            </details>
+
+            <button type="button" id="lang-toggle">
+                <span class="eng">ENG</span>/<span class="deu">DEU</span>
+            </button>
+            <button type="button" id="theme-toggle"></button>
+        </nav>
+    </header>
+
+    <main>
+        <h1><span lang="en">Master Thesis</span><span lang="de">Masterarbeit</span></h1>
+        <p><span lang="en">Scaling Hyperbolic Busemann Learning to 1,000 classes</span><span lang="de">Hyperbolic Busemann Learning auf 1&#39;000 Klassen skalieren</span></p>
+        <p><span lang="en">University of Amsterdam, Data Science, 2022</span><span lang="de">Universität Amsterdam, Data Science, 2022</span></p>
+        <p class="center">
+            <a class="button" href="documents/Thesis_David_Jung.pdf" target="_blank" rel="noopener"><span lang="en">Read the full thesis (PDF)</span><span lang="de">Ganze Arbeit lesen (PDF)</span></a>
+        </p>
+
+        <hr>
+
+        <!-- Idea -->
+        <section>
+            <h2><span lang="en">The Idea</span><span lang="de">Die Idee</span></h2>
+            <p lang="en">A neural network that classifies images or other data usually needs one output per class. With many classes, this gets slow. An alternative is to give every class a fixed point in space, a so-called prototype. The network then learns to move each example towards the prototype of its class.</p>
+            <p lang="de">Ein neuronales Netz, das Bilder oder andere Daten klassifiziert, braucht normalerweise einen Ausgang pro Klasse. Bei vielen Klassen wird das langsam. Eine Alternative ist, jeder Klasse einen festen Punkt im Raum zu geben, einen sogenannten Prototyp. Das Netz lernt dann, jedes Beispiel in Richtung des Prototyps seiner Klasse zu bewegen.</p>
+            <p lang="en">Hyperbolic Busemann Learning (HBL) does this in hyperbolic space, a curved space that can be drawn as a disc. The prototypes sit on its edge, which is infinitely far away from every point inside. The Busemann function still makes it possible to measure how close an example is to its prototype.</p>
+            <p lang="de">Hyperbolic Busemann Learning (HBL) macht das im hyperbolischen Raum, einem gekrümmten Raum, den man als Scheibe darstellen kann. Die Prototypen liegen auf dem Rand, der von jedem Punkt im Inneren unendlich weit entfernt ist. Mit der Busemann-Funktion lässt sich trotzdem messen, wie nahe ein Beispiel bei seinem Prototyp ist.</p>
+            <figure>
+                <a href="documents/learning_path.png" target="_blank" rel="noopener"><img src="documents/learning_path.png" width="1000" height="806" alt="Circle with the path of one example from near the centre towards its prototype on the right edge"></a>
+                <figcaption><span lang="en">One example moves from its start (0) towards its prototype on the right edge during 30 rounds of training.</span><span lang="de">Ein Beispiel bewegt sich in 30 Trainingsrunden vom Start (0) in Richtung seines Prototyps am rechten Rand.</span></figcaption>
+            </figure>
+        </section>
+
+        <!-- Question -->
+        <section>
+            <h2><span lang="en">The Question</span><span lang="de">Die Fragestellung</span></h2>
+            <p lang="en">HBL had only been tested with up to 200 classes, and its advantage became smaller as the number of classes grew. I wanted to find out why, and how the method can be scaled to 1,000 classes. For this I created synthetic data sets with 10, 100 and 1,000 classes and compared HBL with softmax, the standard approach.</p>
+            <p lang="de">HBL war erst mit bis zu 200 Klassen getestet worden, und der Vorteil wurde mit mehr Klassen kleiner. Ich wollte herausfinden, woran das liegt und wie sich die Methode auf 1'000 Klassen skalieren lässt. Dafür habe ich synthetische Datensätze mit 10, 100 und 1'000 Klassen erstellt und HBL mit Softmax verglichen, dem Standardansatz.</p>
+        </section>
+
+        <!-- Solution -->
+        <section>
+            <h2><span lang="en">The Solution</span><span lang="de">Die Lösung</span></h2>
+            <p lang="en">The cause was vanishing gradients: the learning signal becomes so small that the network stops improving. A technique called clipping helps. It limits how far an example can move towards the edge, controlled by a value r. The more dimensions the space has, the smaller r should be.</p>
+            <p lang="de">Die Ursache waren verschwindende Gradienten: Das Lernsignal wird so klein, dass sich das Netz nicht mehr verbessert. Dagegen hilft eine Technik namens Clipping. Sie begrenzt, wie weit sich ein Beispiel zum Rand bewegen kann, gesteuert durch einen Wert r. Je mehr Dimensionen der Raum hat, desto kleiner sollte r sein.</p>
+            <figure>
+                <a href="documents/clipping_values.png" target="_blank" rel="noopener"><img src="documents/clipping_values.png" width="1600" height="535" alt="Three discs with coloured dots for r = 0.01, 0.3 and 5.0. The dots spread further towards the edge as r grows"></a>
+                <figcaption><span lang="en">1,000 classes in two dimensions: with a small r the examples stay in the centre, with a larger r they get closer to the edge.</span><span lang="de">1&#39;000 Klassen in zwei Dimensionen: Bei kleinem r bleiben die Beispiele in der Mitte, bei grösserem r kommen sie näher an den Rand.</span></figcaption>
+            </figure>
+        </section>
+
+        <!-- Results -->
+        <section>
+            <h2><span lang="en">The Results</span><span lang="de">Die Resultate</span></h2>
+            <p lang="en">With 1,000 classes and 1,000 dimensions, the accuracy rose from 14.6% to 77.2% thanks to clipping and a lower learning rate. The charts show how often each class was predicted during training. Ideally, all bars would reach the black line. Without clipping, the network keeps choosing the same few classes.</p>
+            <p lang="de">Bei 1'000 Klassen und 1'000 Dimensionen stieg die Genauigkeit dank Clipping und einer tieferen Lernrate von 14.6% auf 77.2%. Die Diagramme zeigen, wie oft jede Klasse während des Trainings vorhergesagt wurde. Im Idealfall würden alle Balken die schwarze Linie erreichen. Ohne Clipping wählt das Netz immer wieder dieselben wenigen Klassen.</p>
+            <div class="figure-row">
+                <figure>
+                    <a href="documents/without_clipping.png" target="_blank" rel="noopener"><img src="documents/without_clipping.png" width="1000" height="452" alt="Bar chart of predictions per class without clipping, very uneven"></a>
+                    <figcaption><span lang="en">Without clipping: very uneven</span><span lang="de">Ohne Clipping: sehr ungleichmässig</span></figcaption>
+                </figure>
+                <figure>
+                    <a href="documents/with_clipping.png" target="_blank" rel="noopener"><img src="documents/with_clipping.png" width="1000" height="452" alt="Bar chart of predictions per class with clipping, much more even"></a>
+                    <figcaption><span lang="en">With clipping: much more even</span><span lang="de">Mit Clipping: deutlich gleichmässiger</span></figcaption>
+                </figure>
+            </div>
+            <p lang="en">There are limits: softmax was still more accurate with 1,000 classes (98.0%), and with only two dimensions HBL stayed below 20%. The data was also synthetic, so the next step would be a test with real images, such as ImageNet.</p>
+            <p lang="de">Es gibt auch Grenzen: Softmax war bei 1'000 Klassen immer noch genauer (98.0%), und mit nur zwei Dimensionen blieb HBL unter 20%. Zudem waren die Daten synthetisch. Der nächste Schritt wäre deshalb ein Test mit echten Bildern, zum Beispiel mit ImageNet.</p>
+        </section>
+
+        <hr>
+
+        <p><span lang="en">Supervisor: Mina GhadimiAtigh. Examiner: Dr. Pascal Mettes.</span><span lang="de">Betreuung: Mina GhadimiAtigh. Begutachtung: Dr. Pascal Mettes.</span></p>
+        <p class="center">
+            <a class="button" href="documents/Thesis_David_Jung.pdf" target="_blank" rel="noopener"><span lang="en">Read the full thesis (PDF)</span><span lang="de">Ganze Arbeit lesen (PDF)</span></a>
+        </p>
+        <p class="center">
+            <a class="button" href="https://github.com/damajojung/HBL_Exploration" target="_blank" rel="noopener"><span lang="en">View the code on GitHub</span><span lang="de">Code auf GitHub ansehen</span></a>
+        </p>
+    </main>
+</body>
+</html>
