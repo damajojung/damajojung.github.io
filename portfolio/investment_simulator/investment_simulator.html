@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-en="Investment Simulator | damajojung" data-de="Investment-Simulator | damajojung">Investment Simulator | damajojung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="../../css/style.css">
+    <script src="../../js/main.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../../index.html"><span lang="en">Home</span><span lang="de">Start</span></a>
+
+            <details name="menu">
+                <summary><span lang="en">About</span><span lang="de">Über mich</span></summary>
+                <div class="dropdown">
+                    <a href="../../about.html"><span lang="en">About me</span><span lang="de">Über mich</span></a>
+                    <a href="../../cv.html"><span lang="en">CV</span><span lang="de">Lebenslauf</span></a>
+                </div>
+            </details>
+
+            <details name="menu">
+                <summary class="active">Portfolio</summary>
+                <div class="dropdown">
+                    <a href="../../portfolio/investment_simulator/investment_simulator.html" aria-current="page"><span lang="en">Investment Simulator</span><span lang="de">Investment-Simulator</span></a>
+                    <a href="../../portfolio/modus_operandi/modus_operandi.html">Modus Operandi</a>
+                </div>
+            </details>
+
+            <button type="button" id="lang-toggle">
+                <span class="eng">ENG</span>/<span class="deu">DEU</span>
+            </button>
+            <button type="button" id="theme-toggle"></button>
+        </nav>
+    </header>
+
+    <main>
+        <h1><span lang="en">Investment Simulator</span><span lang="de">Investment-Simulator</span></h1>
+        <p><span lang="en">A dashboard that shows how regular investing could grow over time</span><span lang="de">Ein Dashboard, das zeigt, wie regelmässiges Investieren über die Zeit wachsen könnte</span></p>
+        <p><span lang="en">Personal project, 2026</span><span lang="de">Persönliches Projekt, 2026</span></p>
+        <p class="center">
+            <a class="button" href="https://github.com/damajojung/dca_dashboard" target="_blank" rel="noopener"><span lang="en">View the code on GitHub</span><span lang="de">Code auf GitHub ansehen</span></a>
+        </p>
+
+        <hr>
+
+        <!-- Idea -->
+        <section>
+            <h2><span lang="en">The Project</span><span lang="de">Das Projekt</span></h2>
+            <p lang="en">Dollar-cost averaging (DCA) means investing a fixed amount at regular intervals, no matter how the market is doing. The simulator projects such a plan into the future and shows what fees and inflation do to the result.</p>
+            <p lang="de">Dollar-Cost-Averaging (DCA) bedeutet, regelmässig einen fixen Betrag zu investieren, egal wie der Markt gerade steht. Der Simulator rechnet einen solchen Plan in die Zukunft und zeigt, wie sich Gebühren und Inflation auf das Ergebnis auswirken.</p>
+            <p lang="en">It works with any share or fund on Yahoo Finance. Prices are converted into your own currency (CHF, EUR, USD or GBP) at the latest exchange rate.</p>
+            <p lang="de">Er funktioniert mit jeder Aktie und jedem Fonds auf Yahoo Finance. Die Preise werden zum aktuellen Wechselkurs in die eigene Währung umgerechnet (CHF, EUR, USD oder GBP).</p>
+        </section>
+
+        <!-- Inputs -->
+        <section>
+            <h2><span lang="en">What You Can Set</span><span lang="de">Was man einstellen kann</span></h2>
+            <ul class="points">
+                <li lang="en"><strong>Plan:</strong> amount per buy, weekly to yearly buying, start date and a time horizon of up to 50 years.</li>
+                <li lang="de"><strong>Plan:</strong> Betrag pro Kauf, wöchentliche bis jährliche Käufe, Startdatum und ein Zeithorizont von bis zu 50 Jahren.</li>
+                <li lang="en"><strong>Current holdings:</strong> shares you already own, entered as a number or a value.</li>
+                <li lang="de"><strong>Bestand:</strong> Anteile, die man bereits besitzt, als Anzahl oder als Wert.</li>
+                <li lang="en"><strong>Assumptions:</strong> yearly return and inflation. The past return is shown as a guide.</li>
+                <li lang="de"><strong>Annahmen:</strong> jährliche Rendite und Inflation. Die vergangene Rendite dient als Orientierung.</li>
+                <li lang="en"><strong>Fees:</strong> trading and currency fees, as a percentage, a fixed amount or both.</li>
+                <li lang="de"><strong>Gebühren:</strong> Handels- und Wechselgebühren, in Prozent, als fixer Betrag oder beides.</li>
+            </ul>
+        </section>
+
+        <!-- Example -->
+        <section>
+            <h2><span lang="en">An Example</span><span lang="de">Ein Beispiel</span></h2>
+            <p lang="en">Someone invests CHF 500 every month for 20 years in a global fund (VT). With an assumed return of 7% per year, the CHF 120,000 paid in would grow to around CHF 254,000. With 2% inflation, that is worth around CHF 171,000 in today's money. The fees add up to about CHF 660.</p>
+            <p lang="de">Jemand investiert 20 Jahre lang jeden Monat CHF 500 in einen weltweiten Fonds (VT). Bei einer angenommenen Rendite von 7% pro Jahr würden aus den einbezahlten CHF 120'000 rund CHF 254'000. Bei 2% Inflation entspricht das etwa CHF 171'000 in heutigem Geld. Die Gebühren betragen insgesamt rund CHF 660.</p>
+            <figure>
+                <a href="documents/growth_chart.png" target="_blank" rel="noopener"><img src="documents/growth_chart.png" width="2400" height="1456" alt="Dashboard with a chart of portfolio value, value in today&#39;s money, contributions and fees over 20 years"></a>
+                <figcaption><span lang="en">Projected growth: portfolio value (blue), value in today's money (green) and contributions (grey). Click to enlarge.</span><span lang="de">Erwartetes Wachstum: Portfoliowert (blau), Wert in heutigem Geld (grün) und Einzahlungen (grau). Zum Vergrössern anklicken.</span></figcaption>
+            </figure>
+            <figure>
+                <a href="documents/summary_table.png" target="_blank" rel="noopener"><img src="documents/summary_table.png" width="2400" height="1456" alt="Dashboard with a table that lists every buy with fees, price and shares"></a>
+                <figcaption><span lang="en">Every buy with its fees, price and shares, also available as a CSV download.</span><span lang="de">Jeder Kauf mit Gebühren, Preis und Anteilen, auch als CSV-Download verfügbar.</span></figcaption>
+            </figure>
+        </section>
+
+        <!-- Technology -->
+        <section>
+            <h2><span lang="en">How It Is Built</span><span lang="de">Wie es gebaut ist</span></h2>
+            <p>Python, Streamlit, pandas, Plotly, yfinance</p>
+            <p lang="en">The calculations are separate from the user interface and covered by automated tests.</p>
+            <p lang="de">Die Berechnungen sind von der Benutzeroberfläche getrennt und durch automatisierte Tests abgedeckt.</p>
+            <p lang="en">The simulator assumes the same return every year, while real markets go up and down. It is a tool for understanding and planning, not financial advice.</p>
+            <p lang="de">Der Simulator nimmt jedes Jahr die gleiche Rendite an, während echte Märkte schwanken. Er hilft beim Verstehen und Planen, ist aber keine Anlageberatung.</p>
+        </section>
+    </main>
+</body>
+</html>
