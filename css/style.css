@@ -1,6 +1,6 @@
 :root {
-    --font-heading: "IBM Plex Mono", monospace;
-    --font-body: "IBM Plex Sans", sans-serif;
+    --font-heading: "JetBrains Mono", monospace;
+    --font-body: "JetBrains Mono", monospace;
 
     /* Light mode colours */
     color-scheme: light;
@@ -249,6 +249,7 @@ body:has(.home) {
 .home h1 {
     margin: 0;
     font-size: clamp(1.5rem, 7vmin, 4rem);
+    font-weight: 800;
     line-height: 1;
 }
 
@@ -279,7 +280,7 @@ body:has(.home) {
     margin: 3rem 0 0.5rem;
 }
 
-.cv h2 + h3 {
+.cv h2+h3 {
     margin-top: 1.5rem;
 }
 
@@ -325,7 +326,8 @@ body:has(.home) {
     gap: 0.5rem;
     height: 2.5rem;
     margin: 0;
-    padding: 0 0 4rem; /* room for the text below the dots */
+    padding: 0 0 4rem;
+    /* room for the text below the dots */
     list-style: none;
 }
 
@@ -402,8 +404,8 @@ body:has(.home) {
 }
 
 /* Subtitles below the page title */
-main h1 + p,
-main h1 + p + p {
+main h1+p,
+main h1+p+p {
     text-align: center;
 }
 
