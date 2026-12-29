@@ -105,6 +105,45 @@
             </div>
         </section>
 
+        <!-- LDA result -->
+        <section>
+            <h2><span lang="en">Topics in the Verdicts</span><span lang="de">Themen in den Urteilen</span></h2>
+            <p lang="en">LDA only finds groups of words. What a topic is about, the analyst has to decide. This view helps with that: the circles on the left are the topics, and the bars on the right show the ten most relevant words of the selected topic. Red is how often a word appears within the topic, blue is how often it appears in all verdicts.</p>
+            <p lang="de">LDA findet nur Gruppen von Wörtern. Worum es in einem Thema geht, müssen die Analysten selbst bestimmen. Dabei hilft diese Ansicht: Die Kreise links sind die Themen, und die Balken rechts zeigen die zehn wichtigsten Wörter des gewählten Themas. Rot zeigt, wie oft ein Wort im Thema vorkommt, Blau, wie oft es in allen Urteilen vorkommt.</p>
+            <figure>
+                <a href="documents/lda_selected_term.png" target="_blank" rel="noopener"><img src="documents/lda_selected_term.png" width="1203" height="756" alt="Topic map on the left and bar chart with the ten most relevant words of topic 2 on the right"></a>
+                <figcaption><span lang="en">The word <i>betrokken</i> (involved) is selected. It appears almost only in topic 2, so only that circle is large. Click to enlarge.</span><span lang="de">Das Wort <i>betrokken</i> (beteiligt) ist ausgewählt. Es kommt fast nur in Thema 2 vor, deshalb ist nur dieser Kreis gross. Zum Vergrössern anklicken.</span></figcaption>
+            </figure>
+        </section>
+
+        <!-- LSA result -->
+        <section>
+            <h2><span lang="en">Words That Belong Together</span><span lang="de">Wörter, die zusammengehören</span></h2>
+            <p lang="en">LSA also finds topics, and we show them as a network. Here are four topics from verdicts about hard drugs, each with its ten most important words. The red words belong to more than one topic and connect them.</p>
+            <p lang="de">Auch LSA findet Themen, und wir zeigen sie als Netzwerk. Hier sind vier Themen aus Urteilen zu harten Drogen, jedes mit seinen zehn wichtigsten Wörtern. Die roten Wörter gehören zu mehreren Themen und verbinden sie.</p>
+            <figure>
+                <a href="documents/lsa_harddrugs.svg" target="_blank" rel="noopener"><img src="documents/lsa_harddrugs.svg" width="1090" height="900" alt="Network of four topics and their words, connected by the shared words gram, cocaine, heroine, telkens and wapen"></a>
+                <figcaption><span lang="en">For example, <i>wapen</i> (weapon) connects topics 1 and 4. Topic 4 also contains <i>loods</i> (warehouse) and <i>vuurwapen</i> (firearm). Redrawn from the project data. Click to enlarge.</span><span lang="de">Zum Beispiel verbindet <i>wapen</i> (Waffe) die Themen 1 und 4. Zu Thema 4 gehören auch <i>loods</i> (Lagerhalle) und <i>vuurwapen</i> (Schusswaffe). Neu gezeichnet aus den Projektdaten. Zum Vergrössern anklicken.</span></figcaption>
+            </figure>
+        </section>
+
+        <!-- TF-IDF results -->
+        <section>
+            <h2><span lang="en">Important Words per Verdict</span><span lang="de">Wichtige Wörter pro Urteil</span></h2>
+            <p lang="en">With TF-IDF, analysts can see quickly what a single verdict is about. Every row is a verdict, and its most important word is on the left. The darker the field, the more important the word.</p>
+            <p lang="de">Mit TF-IDF sehen Analysten schnell, worum es in einem einzelnen Urteil geht. Jede Zeile ist ein Urteil, und das wichtigste Wort steht links. Je dunkler das Feld, desto wichtiger das Wort.</p>
+            <figure>
+                <a href="documents/heatmap_tfidf.svg" target="_blank" rel="noopener"><img src="documents/heatmap_tfidf.svg" width="1294" height="644" alt="Heatmap with 30 verdicts as rows and their ten most important words as columns"></a>
+                <figcaption><span lang="en">Verdict 7, for example, is about cannabis plants (<i>hennepplant</i>). The red dots mark words that were searched for. Click to enlarge.</span><span lang="de">In Urteil 7 geht es zum Beispiel um Hanfpflanzen (<i>hennepplant</i>). Die roten Punkte markieren gesuchte Wörter. Zum Vergrössern anklicken.</span></figcaption>
+            </figure>
+            <p lang="en">The score of a word can also be followed over the years. It shows how important the word is in the verdicts, not how many crimes there were.</p>
+            <p lang="de">Der Wert eines Wortes lässt sich auch über die Jahre verfolgen. Er zeigt, wie wichtig das Wort in den Urteilen ist, und nicht, wie viele Straftaten es gab.</p>
+            <figure>
+                <a href="documents/tfidf_geweld.png" target="_blank" rel="noopener"><img src="documents/tfidf_geweld.png" width="814" height="669" alt="Line chart of the TF-IDF score of the word geweld from 2018 to 2021"></a>
+                <figcaption><span lang="en">The word <i>geweld</i> (violence) was most important in 2019 and least important in 2020. The vertical axis does not start at zero. Click to enlarge.</span><span lang="de">Das Wort <i>geweld</i> (Gewalt) war 2019 am wichtigsten und 2020 am wenigsten wichtig. Die senkrechte Achse beginnt nicht bei null. Zum Vergrössern anklicken.</span></figcaption>
+            </figure>
+        </section>
+
         <!-- Scattertext -->
         <section>
             <h2><span lang="en">Comparing 2018 and 2021</span><span lang="de">2018 und 2021 im Vergleich</span></h2>
